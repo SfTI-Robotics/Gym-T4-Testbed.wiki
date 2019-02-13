@@ -1,7 +1,7 @@
 ### Graphs and Notes
 ----------------------------
 #### Trial 1
-![](DQN/Pong/pure_exploitation_t1.png)
+![10000ep_notLearning](https://github.com/UoA-RL/Gym-T4-Testbed/blob/master/DQN/Pong/10000ep_notLearning.png)
 
 
 ----------------------------
