@@ -1,7 +1,7 @@
 ### Graphs and Notes
 ----------------------------
 #### Trial 1
-![](./DQN/Pong/pure_exploitation_t1.png)
+![](DQN/Pong/pure_exploitation_t1.png)
 
 
 ----------------------------
