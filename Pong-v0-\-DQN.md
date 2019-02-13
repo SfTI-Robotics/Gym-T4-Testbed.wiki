@@ -1,7 +1,7 @@
 ### Graphs and Notes
 ----------------------------
 #### Trial 1
-![]( pure_exploitation_t1.png)
+![]( Gym-T4-Testbed/DQN/Pong/pure_exploitation_t1.png)
 
 
 ----------------------------
